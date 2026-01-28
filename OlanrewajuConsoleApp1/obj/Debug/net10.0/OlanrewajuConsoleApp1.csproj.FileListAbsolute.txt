@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.sourcelink.json
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\bin\Debug\net10.0\OlanrewajuConsoleApp1.exe
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\bin\Debug\net10.0\OlanrewajuConsoleApp1.deps.json
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\bin\Debug\net10.0\OlanrewajuConsoleApp1.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\bin\Debug\net10.0\OlanrewajuConsoleApp1.dll
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\bin\Debug\net10.0\OlanrewajuConsoleApp1.pdb
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.dll
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\refint\OlanrewajuConsoleApp1.dll
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.pdb
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\OlanrewajuConsoleApp1.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\OlanrewajuConsoleApp1\OlanrewajuConsoleApp1\obj\Debug\net10.0\ref\OlanrewajuConsoleApp1.dll
